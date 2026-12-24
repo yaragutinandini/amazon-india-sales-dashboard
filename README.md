@@ -135,39 +135,41 @@ Order Status KPIs
 - Geographical Sales Distribution Across India
 
 📸 Dashboard Screenshots
-"Overall Sales Dashboard"(screenshots/category%20wise%20sales%20analysis.png)
 ## 📊 Dashboard Preview
+Overall Sales Dashboard
 
-![Amazon Sales Dashboard](screenshots/overall sales dashboard.png)
 
 
-Category-Wise Sales Analysis
 
-"Category Wise Sales Analysis" (screenshots/category%20wise%20sales%20analysis.png)
 ## 📊 Dashboard Preview
+Category Wise Sales Analysis
 
-![Amazon Sales Dashboard](screenshots/categorywise sales analysis.png)
 
+
+
+
+
+
+## 📊 Dashboard Preview
 Order Status & Revenue Loss Analysis
 
-"Order Status Analysis" (screenshots/order%20status%20%26%20revenue%20loss%20analysis.png)
+
+
+
+
 ## 📊 Dashboard Preview
-
-![Amazon Sales Dashboard](screenshots/order status &revenue loss analysis.png)
-
 Payment & Fulfillment Performance
 
-"Payment and Fulfillment Performance" (screenshots/payment%20and%20fulfillment%20performance.png)
+
+
+
 ## 📊 Dashboard Preview
-
-![Amazon Sales Dashboard](screenshots/payment and fullfillment performance.png)
-
 Geographic Performance Analysis
 
-"Geographic Performance Analysis" (screenshots/geographic%20performance%20analysis.png)
-## 📊 Dashboard Preview
 
-![Amazon Sales Dashboard](screenshots/geographic performance analysis.png)
+
+
+
 
 📁 Project Structure
 
