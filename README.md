@@ -159,7 +159,7 @@ Order Status KPIs
 📸 Dashboard Screenshots
 ## 📊 Dashboard Preview
 Overall Sales Dashboard
-<img width="596" height="469" alt="overallsalesdashboard" src="https://github.com/user-attachments/assets/058726ad-2de0-4b1b-90c0-3c8b6c4f0adb" />
+<img width="596" height="469" alt="overallsalesdashboard" src="https://github.com/user-attachments/assets/058726ad-2de0-4b1b-90c0-3c8b6c4f0adb"/>
 
 
 
@@ -185,9 +185,11 @@ Order Status & Revenue Loss Analysis
 
 
 
+
 ## 📊 Dashboard Preview
 Payment & Fulfillment Performance
 <img width="777" height="494" alt="paymentandfullfillmentperformance" src="https://github.com/user-attachments/assets/be83db03-75dc-4533-a987-d65ce18f2855" />
+
 
 
 
