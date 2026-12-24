@@ -97,7 +97,8 @@ All dashboard screenshots are available in the "screenshots" folder.
 
 Overall Sales Dashboard
 
-"Overall Sales Dashboard" (screenshots/overall%20sales%20dashboard.png)
+"Overall Sales Dashboard"
+
 
 Category-Wise Sales Analysis
 
