@@ -137,7 +137,7 @@ Order Status KPIs
 📸 Dashboard Screenshots
 ## 📊 Dashboard Preview
 Overall Sales Dashboard
-https://github.com/yaragutinandini/amazon-india-sales-dashboard/tree/main
+screenshots/overall sales dashboard.png
 
 
 
