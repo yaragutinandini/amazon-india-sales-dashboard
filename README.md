@@ -104,15 +104,10 @@ Overall Cancellation Rate|   5.00%
 - Geographical Sales Distribution Across India
 
 📸 Dashboard Screenshots
-
-All dashboard screenshots are available in the "screenshots" folder.
-
-Overall Sales Dashboard
-
 "Overall Sales Dashboard"(screenshots/category%20wise%20sales%20analysis.png)
 ## 📊 Dashboard Preview
 
-![Amazon Sales Dashboard](screenshots/overallsalesdashboard.png)
+![Amazon Sales Dashboard](screenshots/overall sales dashboard.png)
 
 
 Category-Wise Sales Analysis
@@ -120,28 +115,28 @@ Category-Wise Sales Analysis
 "Category Wise Sales Analysis" (screenshots/category%20wise%20sales%20analysis.png)
 ## 📊 Dashboard Preview
 
-![Amazon Sales Dashboard](screenshots/categorywisesalesanalysis.png)
+![Amazon Sales Dashboard](screenshots/categorywise sales analysis.png)
 
 Order Status & Revenue Loss Analysis
 
 "Order Status Analysis" (screenshots/order%20status%20%26%20revenue%20loss%20analysis.png)
 ## 📊 Dashboard Preview
 
-![Amazon Sales Dashboard](screenshots/orderstatus&revenuelossanalysis.png)
+![Amazon Sales Dashboard](screenshots/order status &revenue loss analysis.png)
 
 Payment & Fulfillment Performance
 
 "Payment and Fulfillment Performance" (screenshots/payment%20and%20fulfillment%20performance.png)
 ## 📊 Dashboard Preview
 
-![Amazon Sales Dashboard](screenshots/paymentandfullfillmentperformance.png)
+![Amazon Sales Dashboard](screenshots/payment and fullfillment performance.png)
 
 Geographic Performance Analysis
 
 "Geographic Performance Analysis" (screenshots/geographic%20performance%20analysis.png)
 ## 📊 Dashboard Preview
 
-![Amazon Sales Dashboard](screenshots/geographicperformanceanalysis.png)
+![Amazon Sales Dashboard](screenshots/geographic performance analysis.png)
 
 📁 Project Structure
 
