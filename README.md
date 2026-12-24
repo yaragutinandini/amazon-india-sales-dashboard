@@ -138,7 +138,6 @@ Order Status KPIs
 ## 📊 Dashboard Preview
 Overall Sales Dashboard
 <img width="596" height="469" alt="overallsalesdashboard" src="https://github.com/user-attachments/assets/058726ad-2de0-4b1b-90c0-3c8b6c4f0adb" />
-<img width="596" height="469" alt="overallsalesdashboard" src="https://github.com/user-attachments/assets/a8b7b377-bd93-48f6-a5e9-b314a71abccf" />
 
 
 
@@ -147,6 +146,8 @@ Overall Sales Dashboard
 
 ## 📊 Dashboard Preview
 Category Wise Sales Analysis
+<img width="880" height="484" alt="category wise sales analysis " src="https://github.com/user-attachments/assets/0c1260ba-3193-4934-8f9f-d2dcb0595538" />
+
 
 
 
@@ -156,6 +157,7 @@ Category Wise Sales Analysis
 
 ## 📊 Dashboard Preview
 Order Status & Revenue Loss Analysis
+<img width="867" height="436" alt="orderstatus revenuelossanalysis" src="https://github.com/user-attachments/assets/3e25889b-bbd3-46da-aea0-15284cf0ae23" />
 
 
 
@@ -163,12 +165,15 @@ Order Status & Revenue Loss Analysis
 
 ## 📊 Dashboard Preview
 Payment & Fulfillment Performance
+<img width="777" height="494" alt="paymentandfullfillmentperformance" src="https://github.com/user-attachments/assets/be83db03-75dc-4533-a987-d65ce18f2855" />
 
 
 
 
 ## 📊 Dashboard Preview
 Geographic Performance Analysis
+<img width="880" height="498" alt="geographicperformanceanalysis" src="https://github.com/user-attachments/assets/1f638fc1-a5b9-4df5-8899-b1a03e0b66e4" />
+
 
 
 
