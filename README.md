@@ -21,7 +21,7 @@ The dashboard provides meaningful business insights through interactive visualiz
 
 The following KPIs are displayed in the dashboard:
 
-KPI|                  Value
+KPI                  Value
 Total Sales          $155.79M
 Total Profit         $33.17M
 Total Orders         10,000
@@ -32,15 +32,21 @@ Profit Margin        21.29%
 
 Order Status KPIs
 
-Metric| Value
-Delivered Orders| 8K
-Shipped Orders| 868
-Returned Orders| 485
-Cancelled Orders| 500
-Overall Return Rate| 4.85%
-Overall Cancellation Rate| 5.00%
+Metric                     Value
 
-🛠️ Tools & Technologies Used
+Delivered Orders            8K
+
+Shipped Orders              868
+
+Returned Orders             485
+
+Cancelled Orders            500
+
+Overall Return Rate         4.85%
+
+Overall Cancellation Rate   5.00%
+
+🛠️Tools and Technologies
 
 - Microsoft Power BI – Dashboard development and visualization.
 - Microsoft Excel – Data storage and dataset preparation.
@@ -172,3 +178,4 @@ Project Type: Data Analytics & Business Intelligence
 project link :https://github.com/yaragutinandini/amazon-india-sales-dashboard
 
 project created by: Yaraguti Nandini
+
