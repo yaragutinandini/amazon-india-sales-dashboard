@@ -1,10 +1,30 @@
 🛒 Amazon Sales Performance Dashboard
+Name:Yaraguti Nandini
+Tools used: Microsoft Power bi,Microsoft excel
 
 📌 Project Overview
 
 The Amazon Sales Performance Dashboard is an interactive data analytics project developed using Microsoft Power BI. This project analyzes Amazon sales data to understand overall sales performance, profitability, product category performance, order status, payment methods, fulfillment methods, and geographical distribution across Indian states.
 
 The dashboard provides meaningful business insights through interactive visualizations, charts, maps, and Key Performance Indicators (KPIs).
+## Dataset Information
+
+The Amazon Sales Data India dataset contains 10,000 records and 13 columns related to e-commerce sales transactions. It includes order details, product categories, quantities, prices, discounts, sales, profits, payment methods, fulfilment details, order status, and shipping locations.
+
+The dataset is used to analyse sales performance, product categories, customer purchasing patterns, and business profitability.
+
+## Data Preparation
+
+The following data preparation steps were performed:
+
+- Checked the dataset structure and column names.
+- Checked for missing values and duplicate records.
+- Verified data types of numerical and date columns.
+- Ensured consistency in product categories and other fields.
+- Prepared date fields for monthly, quarterly, and yearly analysis.
+- Created calculated measures for total sales, total profit, total orders, and average order value.
+
+The cleaned and prepared data was used to create an interactive Power BI dashboard and generate meaningful business insights.
 
 🎯 Project Objectives
 
