@@ -137,7 +137,10 @@ Order Status KPIs
 📸 Dashboard Screenshots
 ## 📊 Dashboard Preview
 Overall Sales Dashboard
-screenshots/overall sales dashboard.png
+<img width="596" height="469" alt="overallsalesdashboard" src="https://github.com/user-attachments/assets/058726ad-2de0-4b1b-90c0-3c8b6c4f0adb" />
+<img width="596" height="469" alt="overallsalesdashboard" src="https://github.com/user-attachments/assets/a8b7b377-bd93-48f6-a5e9-b314a71abccf" />
+
+
 
 
 
