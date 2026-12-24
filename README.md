@@ -168,4 +168,6 @@ Dataset: Amazon Sales Data
 
 Project Type: Data Analytics & Business Intelligence
 
+project link :https://github.com/yaragutinandini/amazon-india-sales-dashboard
+
 project created by: Yaraguti Nandini
