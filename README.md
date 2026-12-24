@@ -110,23 +110,38 @@ All dashboard screenshots are available in the "screenshots" folder.
 Overall Sales Dashboard
 
 "Overall Sales Dashboard"(screenshots/category%20wise%20sales%20analysis.png)
+## 📊 Dashboard Preview
+
+![Amazon Sales Dashboard](screenshots/overallsalesdashboard.png)
 
 
 Category-Wise Sales Analysis
 
 "Category Wise Sales Analysis" (screenshots/category%20wise%20sales%20analysis.png)
+## 📊 Dashboard Preview
+
+![Amazon Sales Dashboard](screenshots/categorywisesalesanalysis.png)
 
 Order Status & Revenue Loss Analysis
 
 "Order Status Analysis" (screenshots/order%20status%20%26%20revenue%20loss%20analysis.png)
+## 📊 Dashboard Preview
+
+![Amazon Sales Dashboard](screenshots/orderstatus&revenuelossanalysis.png)
 
 Payment & Fulfillment Performance
 
 "Payment and Fulfillment Performance" (screenshots/payment%20and%20fulfillment%20performance.png)
+## 📊 Dashboard Preview
+
+![Amazon Sales Dashboard](screenshots/paymentandfullfillmentperformance.png)
 
 Geographic Performance Analysis
 
 "Geographic Performance Analysis" (screenshots/geographic%20performance%20analysis.png)
+## 📊 Dashboard Preview
+
+![Amazon Sales Dashboard](screenshots/geographicperformanceanalysis.png)
 
 📁 Project Structure
 
