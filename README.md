@@ -20,36 +20,67 @@ The dashboard provides meaningful business insights through interactive visualiz
 📊 Key Performance Indicators (KPIs)
 
 The following KPIs are displayed in the dashboard:
-
-KPI                      Value
-Total Sales        |    155.79M
-
-Total Profit         |  33.17M
-
-Total Orders        |   10,000
-
-Units Sold           |  25K
-
-Average Order Value   | 15.58K
-
-Profit Margin   |       21.29%
-
-
+<table>
+  <tr>
+    <th>KPI</th>
+    <th>Value</th>
+  </tr>
+  <tr>
+    <td>Total Sales</td>
+    <td>₹155.79M</td>
+  </tr>
+  <tr>
+    <td>Total Orders</td>
+    <td>10000</td>
+  </tr>
+  <tr>
+    <td>Total Profit</td>
+    <td>₹33.17M</td>
+  </tr>
+  <tr>
+    <td>Profit Margin</td>
+    <td>21.29%</td>
+  </tr>
+  <tr>
+    <td>average order value</td>
+    <td>₹15.58k</td>
+  </tr>
+  <tr>
+    <td>units sold</td>
+    <td>₹25k</td>
+  </tr>
+</table>
 Order Status KPIs
-
-Metric                     Value
-
-Delivered Orders      |      8K
-
-Shipped Orders        |      868
-
-Returned Orders       |      485
-
-Cancelled Orders       |     500
-
-Overall Return Rate     |    4.85%
-
-Overall Cancellation Rate|   5.00%
+<table>
+  <tr>
+    <th>Metric</th>
+    <th>Value</th>
+  </tr>
+  <tr>
+    <td>Delivered orders</td>
+    <td>8k</td>
+  </tr>
+  <tr>
+    <td>Shipped Orders</td>
+    <td>868</td>
+  </tr>
+  <tr>
+    <td>Returned orders</td>
+    <td>485</td>
+  </tr>
+  <tr>
+    <td>cancelled orders</td>
+    <td>500</td>
+  </tr>
+  <tr>
+    <td>overall return rate</td>
+    <td>4.85%</td>
+  </tr>
+  <tr>
+    <td>overall cancellation rate</td>
+    <td>5.00%</td>
+  </tr>
+</table>
 
 🛠️Tools and Technologies
 
