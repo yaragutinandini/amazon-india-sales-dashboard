@@ -97,7 +97,7 @@ All dashboard screenshots are available in the "screenshots" folder.
 
 Overall Sales Dashboard
 
-"Overall Sales Dashboard"
+"Overall Sales Dashboard"(screenshots/category%20wise%20sales%20analysis.png)
 
 
 Category-Wise Sales Analysis
@@ -121,12 +121,14 @@ Geographic Performance Analysis
 Amazon-Sales-Dashboard/
 │
 ├── screenshots/
+
 │   ├── overall sales dashboard.png
 │   ├── category wise sales analysis.png
 │   ├── order status & revenue loss analysis.png
 │   ├── payment and fulfillment performance.png
 │   └── geographic performance analysis.png
 │
+
 ├── AMAZON SALES DASHBOARD.pbix
 ├── AMAZON SALES DASHBOARD.pdf
 ├── Amazon Sales Data.xlsx
