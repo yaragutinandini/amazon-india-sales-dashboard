@@ -1,8 +1,10 @@
-🛒 Amazon Sales Performance Dashboard
+🛒 AMAZON INDIA SALES ANALYSIS DASHBOARD
+
 Name:Yaraguti Nandini
+
 Tools used: Microsoft Power bi,Microsoft excel
 
-📌 Project Overview
+##📌 Project Overview
 
 The Amazon Sales Performance Dashboard is an interactive data analytics project developed using Microsoft Power BI. This project analyzes Amazon sales data to understand overall sales performance, profitability, product category performance, order status, payment methods, fulfillment methods, and geographical distribution across Indian states.
 
@@ -26,7 +28,7 @@ The following data preparation steps were performed:
 
 The cleaned and prepared data was used to create an interactive Power BI dashboard and generate meaningful business insights.
 
-🎯 Project Objectives
+##🎯 Project Objectives
 
 - Analyze overall sales and profit performance.
 - Identify top-performing product categories.
@@ -37,7 +39,7 @@ The cleaned and prepared data was used to create an interactive Power BI dashboa
 - Analyze state-wise sales and geographical performance.
 - Identify top-selling products.
 
-📊 Key Performance Indicators (KPIs)
+##📊 Key Performance Indicators (KPIs)
 
 The following KPIs are displayed in the dashboard:
 <table>
@@ -102,7 +104,7 @@ Order Status KPIs
   </tr>
 </table>
 
-🛠️Tools and Technologies
+##🛠️Tools and Technologies
 
 - Microsoft Power BI – Dashboard development and visualization.
 - Microsoft Excel – Data storage and dataset preparation.
@@ -110,7 +112,7 @@ Order Status KPIs
 - DAX – KPI calculations and measures.
 - Data Visualization – Charts, graphs, maps, and KPI cards.
 
-📈 Dashboard Pages & Analysis
+##📈 Dashboard Pages & Analysis
 
 1. Overall Sales Dashboard
 
@@ -200,7 +202,7 @@ Geographic Performance Analysis
 
 
 
-📁 Project Structure
+##📁 Project Structure
 
 Amazon-Sales-Dashboard/
 │
@@ -227,7 +229,7 @@ Amazon-Sales-Dashboard/
 │
 └── README.md
 
-🚀 How to Use This Project
+##🚀 How to Use This Project
 
 1. Download or clone this repository.
 2. Open the ".pbix" file using Microsoft Power BI Desktop.
@@ -235,7 +237,7 @@ Amazon-Sales-Dashboard/
 4. Refresh the data.
 5. Explore all five dashboard pages and visualizations.
 
-🔍 Key Business Insights
+##🔍 Key Business Insights
 
 1. Overall Sales Performance:  Generated ₹155.79M in total revenue with ₹33.17M in profit, achieving a profit margin of 21.29%.
 
@@ -257,7 +259,7 @@ Amazon-Sales-Dashboard/
 
 10. Payment Insights:             UPI is the leading payment method based on the dashboard's sales distribution.
 
-💡 Business Recommendations
+##💡 Business Recommendations
 
 - Focus on high-performing products to maximize revenue.
 - Reduce dependency on the Electronics category by expanding other categories.
@@ -266,7 +268,7 @@ Amazon-Sales-Dashboard/
 - Improve order fulfilment and customer experience.
 - Monitor sales and profit trends for better business planning.
 
-📌 Overall Conclusion
+##📌 Overall Conclusion
 
 The analysis provides actionable insights into sales performance, profitability, product trends, geographical distribution, and operational efficiency. It demonstrates how Power BI can transform raw e-commerce data into meaningful insights that support informed business decisions.
 
@@ -274,8 +276,6 @@ This project helped me improve my skills in Data Analytics, Power BI, Excel, Pow
 
 
 Project Name: Amazon Sales Performance Dashboard
-
-Developed Using: Microsoft Power BI
 
 Dataset: Amazon Sales Data
 
