@@ -21,35 +21,35 @@ The dashboard provides meaningful business insights through interactive visualiz
 
 The following KPIs are displayed in the dashboard:
 
-KPI                  Value
-Total Sales      |    $155.79M
+KPI                      Value
+Total Sales        |    $155.79M
 
-Total Profit       |  $33.17M
+Total Profit         |  $33.17M
 
-Total Orders      |   10,000
+Total Orders        |   10,000
 
-Units Sold         |  25K
+Units Sold           |  25K
 
-Average Order Value| $15.58K
+Average Order Value   | $15.58K
 
-Profit Margin |       21.29%
+Profit Margin   |       21.29%
 
 
 Order Status KPIs
 
 Metric                     Value
 
-Delivered Orders            8K
+Delivered Orders      |      8K
 
-Shipped Orders              868
+Shipped Orders        |      868
 
-Returned Orders             485
+Returned Orders       |      485
 
-Cancelled Orders            500
+Cancelled Orders       |     500
 
-Overall Return Rate         4.85%
+Overall Return Rate     |    4.85%
 
-Overall Cancellation Rate   5.00%
+Overall Cancellation Rate|   5.00%
 
 🛠️Tools and Technologies
 
@@ -132,18 +132,26 @@ Geographic Performance Analysis
 
 Amazon-Sales-Dashboard/
 │
+
 ├── screenshots/
 
 │   ├── overall sales dashboard.png
+
 │   ├── category wise sales analysis.png
+
 │   ├── order status & revenue loss analysis.png
+
 │   ├── payment and fulfillment performance.png
+
 │   └── geographic performance analysis.png
 │
 
 ├── AMAZON SALES DASHBOARD.pbix
+
 ├── AMAZON SALES DASHBOARD.pdf
+
 ├── Amazon Sales Data.xlsx
+
 │
 └── README.md
 
@@ -155,18 +163,40 @@ Amazon-Sales-Dashboard/
 4. Refresh the data.
 5. Explore all five dashboard pages and visualizations.
 
-💡 Key Insights
+🔍 Key Business Insights
 
-- The dashboard provides an overview of total sales and profitability.
-- Electronics & Mobiles is the leading category by sales.
-- Monthly sales and profit trends help understand business performance over time.
-- Order status analysis highlights returns and cancellations.
-- Payment and fulfillment analysis helps compare different transaction and delivery methods.
-- Geographic analysis identifies sales and order distribution across Indian states.
+1. Overall Sales Performance:  Generated ₹155.79M in total revenue with ₹33.17M in profit, achieving a profit margin of 21.29%.
 
-🎓 Conclusion
+2. Category-wise Performance:  Electronics & Mobiles dominates sales with approximately ₹124M in revenue, contributing around 80% of total sales.
 
-This project demonstrates how Power BI can transform raw sales data into meaningful business insights. By using interactive dashboards, KPIs, DAX measures, and data visualizations, the project helps understand sales trends, profitability, customer orders, and geographical performance.
+3. Product Performance:       The top-performing products generate significantly higher revenue, highlighting key products driving business growth.
+
+4. Geographic Performance:     Maharashtra leads with 1,840 orders, followed by Karnataka (1,515) and Odisha (1,444).
+
+5. Order Fulfilment:           Out of 10,000 orders, 8,000 were delivered, 868 shipped, 485 returned, and 500 cancelled.
+
+6. Return Analysis:             The overall return rate stands at 4.85%, indicating opportunities to improve product quality and customer satisfaction.
+
+7. Cancellation Analysis:        The cancellation rate is 5%, highlighting the need to improve order processing and fulfilment efficiency.
+
+8. Category-wise Returns:         Electronics & Mobiles recorded the highest returns, with 164 orders.
+
+9. Category-wise Cancellations:   Apparel & Fashion recorded the highest cancellations, with 148 orders.
+
+10. Payment Insights:             UPI is the leading payment method based on the dashboard's sales distribution.
+
+💡 Business Recommendations
+
+- Focus on high-performing products to maximize revenue.
+- Reduce dependency on the Electronics category by expanding other categories.
+- Investigate product returns and cancellation reasons.
+- Strengthen marketing strategies in lower-performing states.
+- Improve order fulfilment and customer experience.
+- Monitor sales and profit trends for better business planning.
+
+📌 Overall Conclusion
+
+The analysis provides actionable insights into sales performance, profitability, product trends, geographical distribution, and operational efficiency. It demonstrates how Power BI can transform raw e-commerce data into meaningful insights that support informed business decisions.
 
 This project helped me improve my skills in Data Analytics, Power BI, Excel, Power Query, DAX, and Data Visualization.
 
