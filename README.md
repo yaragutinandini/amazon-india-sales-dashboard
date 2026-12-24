@@ -159,7 +159,11 @@ This project helped me improve my skills in Data Analytics, Power BI, Excel, Pow
 ---
 
 Project Name: Amazon Sales Performance Dashboard
+
 Developed Using: Microsoft Power BI
+
 Dataset: Amazon Sales Data
+
 Project Type: Data Analytics & Business Intelligence
+
 project created by: Yaraguti Nandini
