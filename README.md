@@ -22,12 +22,17 @@ The dashboard provides meaningful business insights through interactive visualiz
 The following KPIs are displayed in the dashboard:
 
 KPI                  Value
-Total Sales          $155.79M
-Total Profit         $33.17M
-Total Orders         10,000
-Units Sold           25K
-Average Order Value  $15.58K
-Profit Margin        21.29%
+Total Sales      |    $155.79M
+
+Total Profit       |  $33.17M
+
+Total Orders      |   10,000
+
+Units Sold         |  25K
+
+Average Order Value| $15.58K
+
+Profit Margin |       21.29%
 
 
 Order Status KPIs
@@ -165,7 +170,6 @@ This project demonstrates how Power BI can transform raw sales data into meaning
 
 This project helped me improve my skills in Data Analytics, Power BI, Excel, Power Query, DAX, and Data Visualization.
 
----
 
 Project Name: Amazon Sales Performance Dashboard
 
